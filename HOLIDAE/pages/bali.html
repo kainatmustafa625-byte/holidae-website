@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Bali Paradise holiday package - 7 nights in Bali, Indonesia from £799 per person. Book with Holidae." />
+  <title>Bali Paradise Package - Holidae</title>
+  <link rel="stylesheet" href="../css/style.css" />
+  <style>
+    /* Gallery grid for the package page */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      gap: 12px;
+      margin-bottom: 35px;
+      border-radius: var(--radius);
+      overflow: hidden;
+    }
+
+    .gallery-grid img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .gallery-main {
+      height: 400px;
+    }
+
+    .gallery-side {
+      display: grid;
+      grid-template-rows: 1fr 1fr;
+      gap: 12px;
+    }
+
+    .gallery-side img {
+      height: 194px;
+    }
+
+    .itinerary-item {
+      background: var(--white);
+      border-radius: var(--radius);
+      padding: 20px 25px;
+      margin-bottom: 15px;
+      box-shadow: var(--shadow);
+      border-left: 4px solid var(--primary);
+    }
+
+    .itinerary-item h4 {
+      font-family: var(--font-display);
+      font-size: 1.1rem;
+      color: var(--secondary);
+      margin-bottom: 6px;
+    }
+
+    .itinerary-item p {
+      color: var(--grey);
+      font-size: 0.92rem;
+      line-height: 1.6;
+    }
+
+    .itinerary-day {
+      display: inline-block;
+      background: var(--primary);
+      color: var(--white);
+      padding: 3px 12px;
+      border-radius: 20px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    /* Booking confirmation message */
+    #bookingConfirm {
+      display: none;
+      text-align: center;
+      padding: 30px;
+    }
+
+    #bookingConfirm h3 {
+      font-family: var(--font-display);
+      color: #27ae60;
+      font-size: 1.4rem;
+      margin-bottom: 10px;
+    }
+
+    #bookingConfirm p {
+      color: var(--grey);
+      font-size: 0.93rem;
+    }
+
+    /* Responsive gallery */
+    @media (max-width: 768px) {
+      .gallery-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .gallery-main {
+        height: 250px;
+      }
+
+      .gallery-side {
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: none;
+      }
+
+      .gallery-side img {
+        height: 130px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .gallery-side {
+        grid-template-columns: 1fr;
+      }
+
+      .gallery-side img {
+        height: 160px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- ========== NAVIGATION ========== -->
+  <nav>
+    <div class="nav-container">
+      <a href="../index.html" class="nav-logo">Holid<span>ae</span></a>
+      <ul class="nav-links">
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="packages.html">Packages</a></li>
+        <li><a href="bali.html" class="active">Bali Special</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html" class="btn-nav">Contact</a></li>
+      </ul>
+      <button class="hamburger" aria-label="Toggle mobile menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <ul class="mobile-menu">
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="packages.html">Packages</a></li>
+      <li><a href="bali.html">Bali Special</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- ========== PAGE BANNER ========== -->
+  <div class="page-banner">
+    <div class="page-banner-content">
+      <h1>🌴 Bali Paradise</h1>
+      <p>7 nights · Indonesia · From £799 per person</p>
+    </div>
+  </div>
+
+  <!-- ========== PACKAGE CONTENT ========== -->
+  <section>
+    <div class="container">
+      <div class="package-detail-grid">
+
+        <!-- LEFT: Package info -->
+        <div>
+          <!-- Photo Gallery -->
+          <div class="gallery-grid fade-in">
+            <img class="gallery-main" src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=800&q=80"
+              alt="Bali rice terraces at sunrise" />
+            <div class="gallery-side">
+              <img src="https://images.unsplash.com/photo-1552733407-5d5c46c3bb3b?w=400&q=80"
+                alt="Balinese temple at sunset" />
+              <img src="https://images.unsplash.com/photo-1519922639192-e73293ca430e?w=400&q=80"
+                alt="Bali beach with palm trees" />
+            </div>
+          </div>
+
+          <!-- Description -->
+          <div class="package-info fade-in">
+            <h2>About This Package</h2>
+            <p>Bali is one of the world's most beloved island destinations, and for good reason. From the spiritual
+              heart of Ubud to the surf-washed shores of Seminyak, Bali offers an extraordinary mix of culture, nature,
+              and relaxation. This 7-night package takes you to the very best the island has to offer.</p>
+            <p>You'll explore ancient Hindu temples draped in incense smoke, wander through impossibly lush rice
+              terraces, and unwind on some of Southeast Asia's most beautiful beaches. Bali is an island that truly has
+              it all — and we've made it affordable.</p>
+          </div>
+
+          <!-- What's Included -->
+          <div class="package-includes fade-in" style="margin-top:30px;">
+            <h3>What's Included</h3>
+            <ul>
+              <li>Return flights from London Heathrow</li>
+              <li>7 nights in a 4-star resort (breakfast included)</li>
+              <li>Airport transfers (arrival and departure)</li>
+              <li>Temple and rice terrace guided tour (Day 3)</li>
+              <li>Sunset dinner cruise (Day 5)</li>
+              <li>Travel insurance</li>
+              <li>ATOL protection</li>
+              <li>24/7 Holidae support</li>
+            </ul>
+          </div>
+
+          <!-- Itinerary -->
+          <div style="margin-top:40px;" class="fade-in">
+            <h3 style="font-family:var(--font-display); font-size:1.4rem; margin-bottom:20px; color:var(--secondary);">
+              Sample Itinerary</h3>
+
+            <div class="itinerary-item">
+              <span class="itinerary-day">Day 1</span>
+              <h4>Arrival in Bali</h4>
+              <p>Fly from London Heathrow. Arrive at Ngurah Rai International Airport and transfer to your hotel in
+                Seminyak. Evening at leisure — enjoy the hotel pool and a welcome dinner.</p>
+            </div>
+
+            <div class="itinerary-item">
+              <span class="itinerary-day">Days 2–3</span>
+              <h4>Seminyak Beach & Ubud Exploration</h4>
+              <p>Relax on Seminyak's stunning beach before heading inland to Ubud. Visit the Sacred Monkey Forest,
+                Tegallalang Rice Terraces, and the stunning Tirta Empul temple.</p>
+            </div>
+
+            <div class="itinerary-item">
+              <span class="itinerary-day">Days 4–5</span>
+              <h4>Cultural Immersion & Sunset Cruise</h4>
+              <p>Attend a traditional Kecak fire dance performance. Explore local markets and enjoy a private sunset
+                dinner cruise along the Bali coastline.</p>
+            </div>
+
+            <div class="itinerary-item">
+              <span class="itinerary-day">Days 6–7</span>
+              <h4>Beach & Relaxation</h4>
+              <p>Spend your final days unwinding at the resort, exploring Kuta beach, or optionally booking a surf
+                lesson. Transfer to airport for departure on Day 8.</p>
+            </div>
+          </div>
+
+          <!-- Embedded Video -->
+          <div style="margin-top:40px;" class="fade-in">
+            <h3 style="font-family:var(--font-display); font-size:1.4rem; margin-bottom:20px; color:var(--secondary);">
+              Experience Bali</h3>
+            <!-- Responsive video embed -->
+            <div
+              style="position:relative; padding-bottom:56.25%; height:0; overflow:hidden; border-radius:var(--radius); box-shadow:var(--shadow);">
+              <iframe src="https://www.youtube.com/embed/ZiSM_zcbDok" title="Bali travel guide video"
+                style="position:absolute; top:0; left:0; width:100%; height:100%; border:none; border-radius:var(--radius);"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowfullscreen loading="lazy">
+              </iframe>
+            </div>
+          </div>
+        </div>
+
+        <!-- RIGHT: Booking Sidebar -->
+        <div class="booking-sidebar fade-in">
+          <div class="price-tag">£799 <span>/ person</span></div>
+          <p style="color:var(--grey); font-size:0.88rem; margin-bottom:20px;">Including flights, hotel & transfers</p>
+
+          <!-- Booking form (validated with JavaScript) -->
+          <form id="bookingForm" novalidate>
+            <div class="form-group">
+              <label for="bookName">Full Name</label>
+              <input type="text" id="bookName" placeholder="Your full name" required />
+            </div>
+            <div class="form-group">
+              <label for="bookEmail">Email Address</label>
+              <input type="email" id="bookEmail" placeholder="your@email.com" required />
+            </div>
+            <div class="form-group">
+              <label for="bookDate">Departure Date</label>
+              <input type="date" id="bookDate" required />
+            </div>
+            <div class="form-group">
+              <label for="bookGuests">Number of Guests</label>
+              <select id="bookGuests" required>
+                <option value="">Select guests</option>
+                <option value="1">1 Guest</option>
+                <option value="2">2 Guests</option>
+                <option value="3">3 Guests</option>
+                <option value="4">4 Guests</option>
+                <option value="5+">5+ Guests</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="bookRoom">Room Type</label>
+              <select id="bookRoom">
+                <option>Standard Double</option>
+                <option>Deluxe Ocean View</option>
+                <option>Pool Villa</option>
+              </select>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width:100%; margin-top:5px;">Book Now</button>
+          </form>
+
+          <!-- Confirmation message (shown after booking) -->
+          <div id="bookingConfirm">
+            <h3>✅ Booking Requested!</h3>
+            <p>Thank you! A member of our team will contact you within 24 hours to confirm your Bali package.</p>
+          </div>
+
+          <p style="font-size:0.8rem; color:var(--grey); margin-top:15px; text-align:center;">🔒 Secure booking · ATOL
+            Protected · Free cancellation within 48hrs</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="nav-logo">Holid<span>ae</span></div>
+        <p>Making affordable travel accessible for everyone.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="packages.html">All Packages</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Support</h4>
+        <ul>
+          <li><a href="#">FAQs</a></li>
+          <li><a href="#">ATOL Protection</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:hello@holidae.co.uk">hello@holidae.co.uk</a></li>
+          <li><a href="tel:+441234567890">0123 456 7890</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="footer-bottom">&copy; 2025 Holidae Ltd. All rights reserved.</p>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+
+</html>

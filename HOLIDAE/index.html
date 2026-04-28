@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <!-- Responsive viewport meta tag - essential for responsive design -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Holidae - Affordable holiday packages to the world's most beautiful destinations." />
+  <title>Holidae - Your Dream Holiday Awaits</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+
+  <!-- ========== NAVIGATION ========== -->
+  <nav>
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">Holid<span>ae</span></a>
+
+      <!-- Desktop navigation links -->
+      <ul class="nav-links">
+        <li><a href="./index.html" class="active">Home</a></li>
+        <li><a href="./pages/packages.html">Packages</a></li>
+        <li><a href="./pages/bali.html">Bali Special</a></li>
+        <li><a href="./pages/about.html">About Us</a></li>
+        <li><a href="./pages/contact.html" class="btn-nav">Contact</a></li>
+      </ul>
+
+      <!-- Hamburger button (visible on mobile) -->
+      <button class="hamburger" aria-label="Toggle mobile menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+
+    <!-- Mobile dropdown menu -->
+    <ul class="mobile-menu">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="pages/packages.html">Packages</a></li>
+      <li><a href="pages/bali.html">Bali Special</a></li>
+      <li><a href="pages/about.html">About Us</a></li>
+      <li><a href="pages/contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- ========== HERO SECTION ========== -->
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-content">
+      <div class="hero-badge">✈ Trusted by 50,000+ Travellers</div>
+      <h1>Your Perfect <span>Holiday</span><br>Starts Here</h1>
+      <p>Discover affordable holiday packages to stunning destinations worldwide. From tropical beaches to historic
+        cities — we've got your dream trip sorted.</p>
+      <div class="hero-buttons">
+        <a href="pages/packages.html" class="btn btn-primary">Browse Packages</a>
+        <a href="pages/about.html" class="btn btn-secondary">Learn More</a>
+      </div>
+
+      <!-- Quick search bar -->
+      <div class="hero-search">
+        <select aria-label="Select destination">
+          <option value="">📍 Destination</option>
+          <option>Bali, Indonesia</option>
+          <option>Santorini, Greece</option>
+          <option>Maldives</option>
+          <option>Tokyo, Japan</option>
+          <option>Barcelona, Spain</option>
+          <option>Dubai, UAE</option>
+        </select>
+        <input type="date" aria-label="Departure date" />
+        <select aria-label="Number of guests">
+          <option value="">👤 Guests</option>
+          <option>1 Guest</option>
+          <option>2 Guests</option>
+          <option>3 Guests</option>
+          <option>4+ Guests</option>
+        </select>
+        <button id="heroSearchBtn" class="btn btn-accent">Search</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FEATURED PACKAGES ========== -->
+  <section>
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-label">Top Picks</span>
+        <h2>Popular Holiday Packages</h2>
+        <p>Hand-picked destinations loved by thousands of travellers every year.</p>
+      </div>
+
+      <div class="cards-grid">
+
+        <!-- Card 1 -->
+        <div class="card fade-in">
+          <div class="card-img-wrap">
+            <img class="card-img" src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=600&q=80"
+              alt="Bali rice terraces and temples" loading="lazy" />
+            <span class="card-badge">Best Seller</span>
+          </div>
+          <div class="card-body">
+            <p class="card-location">📍 Indonesia</p>
+            <h3 class="card-title">Bali Paradise</h3>
+            <p class="card-desc">Explore ancient temples, lush rice terraces, and pristine beaches in the Island of the
+              Gods.</p>
+            <div class="card-meta">
+              <div class="card-price">£799 <span>/ person</span></div>
+              <span class="card-duration">🕐 7 nights</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="card fade-in">
+          <div class="card-img-wrap">
+            <img class="card-img" src="https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?w=600&q=80"
+              alt="Santorini white buildings and blue domes" loading="lazy" />
+            <span class="card-badge">Popular</span>
+          </div>
+          <div class="card-body">
+            <p class="card-location">📍 Greece</p>
+            <h3 class="card-title">Santorini Escape</h3>
+            <p class="card-desc">Iconic white-washed villages, breathtaking caldera views, and spectacular Mediterranean
+              sunsets.</p>
+            <div class="card-meta">
+              <div class="card-price">£1,199 <span>/ person</span></div>
+              <span class="card-duration">🕐 5 nights</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="card fade-in">
+          <div class="card-img-wrap">
+            <img class="card-img" src="https://images.unsplash.com/photo-1512100356356-de1b84283e18?w=600&q=80"
+              alt="Maldives overwater bungalow" loading="lazy" />
+            <span class="card-badge">Luxury</span>
+          </div>
+          <div class="card-body">
+            <p class="card-location">📍 Maldives</p>
+            <h3 class="card-title">Maldives Luxury</h3>
+            <p class="card-desc">Overwater bungalows, crystal-clear lagoons, and world-class snorkelling in paradise.
+            </p>
+            <div class="card-meta">
+              <div class="card-price">£2,499 <span>/ person</span></div>
+              <span class="card-duration">🕐 7 nights</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div style="text-align:center; margin-top:40px;">
+        <a href="pages/packages.html" class="btn btn-primary">View All Packages</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== STATS BANNER ========== -->
+  <div class="stats-banner">
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-item fade-in">
+          <h3>50K+</h3>
+          <p>Happy Customers</p>
+        </div>
+        <div class="stat-item fade-in">
+          <h3>120+</h3>
+          <p>Destinations</p>
+        </div>
+        <div class="stat-item fade-in">
+          <h3>15</h3>
+          <p>Years Experience</p>
+        </div>
+        <div class="stat-item fade-in">
+          <h3>4.9 ★</h3>
+          <p>Average Rating</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========== WHY CHOOSE US ========== -->
+  <section style="background: var(--light-grey);">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-label">Why Holidae</span>
+        <h2>We Make Travel Easy</h2>
+        <p>Everything you need for the perfect holiday, all in one place.</p>
+      </div>
+
+      <div class="features-grid">
+        <div class="feature-card fade-in">
+          <span class="feature-icon">💰</span>
+          <h3>Unbeatable Prices</h3>
+          <p>We negotiate directly with hotels and airlines to bring you the most affordable rates — no hidden fees.</p>
+        </div>
+        <div class="feature-card fade-in">
+          <span class="feature-icon">🛡️</span>
+          <h3>ATOL Protected</h3>
+          <p>All our holidays are fully ATOL protected, giving you complete peace of mind when you book with us.</p>
+        </div>
+        <div class="feature-card fade-in">
+          <span class="feature-icon">📞</span>
+          <h3>24/7 Support</h3>
+          <p>Our dedicated support team is available around the clock, wherever you are in the world.</p>
+        </div>
+        <div class="feature-card fade-in">
+          <span class="feature-icon">✈️</span>
+          <h3>Flexible Flights</h3>
+          <p>Choose from hundreds of departure airports with flexible dates to suit your schedule and budget.</p>
+        </div>
+        <div class="feature-card fade-in">
+          <span class="feature-icon">🏨</span>
+          <h3>Handpicked Hotels</h3>
+          <p>Every hotel is personally vetted by our travel experts to ensure quality and comfort for our customers.</p>
+        </div>
+        <div class="feature-card fade-in">
+          <span class="feature-icon">🌍</span>
+          <h3>Eco-Friendly Travel</h3>
+          <p>We partner with sustainable operators and offset carbon on every booking at no extra cost to you.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== TESTIMONIALS ========== -->
+  <section class="testimonials-section">
+    <div class="container">
+      <div class="section-header fade-in">
+        <span class="section-label" style="color: var(--accent);">Reviews</span>
+        <h2 style="color: var(--white);">What Our Travellers Say</h2>
+      </div>
+
+      <div class="testimonials-grid">
+        <div class="testimonial-card fade-in">
+          <div class="stars">★★★★★</div>
+          <p>"Absolutely incredible experience. Holidae made everything so easy — from booking to the hotel, everything
+            was perfect. Will definitely book again!"</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">SR</div>
+            <div class="author-info">
+              <strong>Sarah R.</strong>
+              <span>Bali, Indonesia</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card fade-in">
+          <div class="stars">★★★★★</div>
+          <p>"The Santorini package was beyond what I expected. The hotel was stunning and the price was genuinely the
+            best I found after searching everywhere."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">JM</div>
+            <div class="author-info">
+              <strong>James M.</strong>
+              <span>Santorini, Greece</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card fade-in">
+          <div class="stars">★★★★☆</div>
+          <p>"Great value for money. Customer service was brilliant when we had a question about our transfer. Really
+            felt looked after the whole trip."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">LP</div>
+            <div class="author-info">
+              <strong>Lisa P.</strong>
+              <span>Maldives</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== NEWSLETTER CTA ========== -->
+  <section class="cta-section">
+    <div class="container">
+      <h2>Get Exclusive Holiday Deals</h2>
+      <p>Subscribe to our newsletter and be the first to hear about flash sales and new destinations.</p>
+      <form class="cta-form" novalidate>
+        <input type="email" placeholder="Enter your email address" aria-label="Email address" required />
+        <button type="submit" class="btn btn-secondary">Subscribe</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="nav-logo">Holid<span>ae</span></div>
+        <p>Making affordable travel accessible for everyone. Your dream holiday is closer than you think.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Destinations</h4>
+        <ul>
+          <li><a href="pages/packages.html">Bali, Indonesia</a></li>
+          <li><a href="pages/packages.html">Santorini, Greece</a></li>
+          <li><a href="pages/packages.html">Maldives</a></li>
+          <li><a href="pages/packages.html">Tokyo, Japan</a></li>
+          <li><a href="pages/packages.html">Barcelona, Spain</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="pages/about.html">About Us</a></li>
+          <li><a href="pages/contact.html">Contact</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Press</a></li>
+          <li><a href="#">Sustainability</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Support</h4>
+        <ul>
+          <li><a href="#">FAQs</a></li>
+          <li><a href="#">Booking Help</a></li>
+          <li><a href="#">ATOL Protection</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms & Conditions</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <p class="footer-bottom">&copy; 2025 Holidae Ltd. All rights reserved. ATOL Protected 12345.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+
+</html>

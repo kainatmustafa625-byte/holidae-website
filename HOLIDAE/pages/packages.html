@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Browse all Holidae holiday packages - affordable trips to amazing destinations worldwide." />
+  <title>Packages - Holidae</title>
+  <link rel="stylesheet" href="../css/style.css" />
+  <style>
+    /* Extra styles for packages page filter bar */
+    .filter-bar {
+      background: var(--white);
+      padding: 25px 30px;
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      margin-bottom: 40px;
+      display: flex;
+      gap: 15px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .filter-bar label {
+      font-weight: 700;
+      font-size: 0.88rem;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      color: var(--secondary);
+      white-space: nowrap;
+    }
+
+    .filter-bar input,
+    .filter-bar select {
+      flex: 1;
+      min-width: 160px;
+      padding: 11px 15px;
+      border: 1.5px solid var(--light-grey);
+      border-radius: 8px;
+      font-family: var(--font-body);
+      font-size: 0.95rem;
+      outline: none;
+      transition: var(--transition);
+      background: var(--light);
+    }
+
+    .filter-bar input:focus,
+    .filter-bar select:focus {
+      border-color: var(--primary);
+      background: var(--white);
+    }
+
+    .no-results {
+      display: none;
+      text-align: center;
+      padding: 60px 20px;
+      color: var(--grey);
+      grid-column: 1 / -1;
+    }
+
+    .no-results h3 {
+      font-family: var(--font-display);
+      font-size: 1.5rem;
+      margin-bottom: 10px;
+      color: var(--secondary);
+    }
+
+    @media (max-width: 480px) {
+      .filter-bar {
+        padding: 18px;
+        flex-direction: column;
+        align-items: stretch;
+      }
+
+      .filter-bar input,
+      .filter-bar select {
+        min-width: 100%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- ========== NAVIGATION ========== -->
+  <nav>
+    <div class="nav-container">
+      <a href="../index.html" class="nav-logo">Holid<span>ae</span></a>
+      <ul class="nav-links">
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="packages.html" class="active">Packages</a></li>
+        <li><a href="bali.html">Bali Special</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html" class="btn-nav">Contact</a></li>
+      </ul>
+      <button class="hamburger" aria-label="Toggle mobile menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <ul class="mobile-menu">
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="packages.html">Packages</a></li>
+      <li><a href="bali.html">Bali Special</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- ========== PAGE BANNER ========== -->
+  <div class="page-banner">
+    <div class="page-banner-content">
+      <h1>All Holiday Packages</h1>
+      <p>Browse our full collection of hand-picked holiday deals</p>
+    </div>
+  </div>
+
+  <!-- ========== PACKAGES SECTION ========== -->
+  <section>
+    <div class="container">
+
+      <!-- Filter / Search Bar (JavaScript interaction) -->
+      <div class="filter-bar fade-in">
+        <label for="packageSearch">🔍</label>
+        <input type="text" id="packageSearch" placeholder="Search by destination or name..."
+          aria-label="Search packages" />
+        <label for="filterDestination">Filter:</label>
+        <select id="filterDestination" aria-label="Filter by destination">
+          <option value="">All Destinations</option>
+          <option value="bali">Bali</option>
+          <option value="greece">Greece</option>
+          <option value="maldives">Maldives</option>
+          <option value="japan">Japan</option>
+          <option value="spain">Spain</option>
+          <option value="dubai">Dubai</option>
+          <option value="thailand">Thailand</option>
+          <option value="portugal">Portugal</option>
+        </select>
+      </div>
+
+      <!-- Packages Grid -->
+      <div class="cards-grid" id="packagesGrid">
+
+        <div class="card package-card" data-title="Bali Paradise" data-dest="bali">
+          <div class="card-img-wrap">
+            <img class="card-img" src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=600&q=80"
+              alt="Bali rice terraces" loading="lazy" />
+            <span class="card-badge">Best Seller</span>
+          </div>
+          <div class="card-body">
+            <p class="card-location">📍 Bali, Indonesia</p>
+            <h3 class="card-title">Bali Paradise</h3>
+            <p class="card-desc">Temples, rice terraces, and stunning beaches in the Island of the Gods.</p>
+            <div class="card-meta">
+              <div class="card-price">£799 <span>/ person</span></div>
+              <span class="card-duration">🕐 7 nights</span>
+            </div>
+            <a href="bali.html" class="btn btn-primary"
+              style="margin-top:15px; width:100%; text-align:center; display:block;">View Package</a>
+          </div>
+        </div>
+
+        <div class="card package-card" data-title="Santorini Escape" data-dest="greece">
+          <div class="card-img-wrap">
+            <img class="card-img" src="https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?w=600&q=80"
+              alt="Santorini sunset view" loading="lazy" />
+            <span class="card-badge">Popular</span>
+          </div>
+          <div class="card-body">
+            <p class="card-location">📍 Santorini, Greece</p>
+            <h3 class="card-title">Santorini Escape</h3>
+            <p class="card-desc">White-washed villages, blue domes, and unforgettable Mediterranean sunsets.</p>
+            <div class="card-meta">
+              <div class="card-price">£1,199 <span>/ person</span></div>
+              <span class="card-duration">🕐 5 nights</span>
+            </div>
+            <a href="#" class="btn btn-primary"
+              style="margin-top:15px; width:100%; text-align:center; display:block;">View Package</a>
+          </div>
+        </div>
+
+        <div class="card package-card" data-title="Maldives Luxury" data-dest="maldives">
+          <div class="card-img-wrap">
+            <img class="card-img" src="https://images.unsplash.com/photo-1512100356356-de1b84283e18?w=600&q=80"
+              alt="Maldives overwater bungalow" loading="lazy" />
+            <span class="card-badge">Luxury</span>
+          </div>
+          <div class="card-body">
+            <p class="card-location">📍 Maldives</p>
+            <h3 class="card-title">Maldives Luxury</h3>
+            <p class="card-desc">Overwater bungalows and crystal-clear lagoons in the most beautiful waters on earth.
+            </p>
+            <div class="card-meta">
+              <div class="card-price">£2,499 <span>/ person</span></div>
+              <span class="card-duration">🕐 7 nights</span>
+            </div>
+            <a href="#" class="btn btn-primary"
+              style="margin-top:15px; width:100%; text-align:center; display:block;">View Package</a>
+          </div>
+        </div>
+
+        <div class="card package-card" data-title="Tokyo Adventure" data-dest="japan">
+          <div class="card-img-wrap">
+            <img class="card-img" src="https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=600&q=80"
+              alt="Tokyo skyline at night" loading="lazy" />
+            <span class="card-badge">New</span>
+          </div>
+          <div class="card-body">
+            <p class="card-location">📍 Tokyo, Japan</p>
+            <h3 class="card-title">Tokyo Adventure</h3>
+            <p class="card-desc">Ancient temples meet futuristic technology in one of the world's most exciting cities.
+            </p>
+            <div class="card-meta">
+              <div class="card-price">£1,349 <span>/ person</span></div>
+              <span class="card-duration">🕐 8 nights</span>
+            </div>
+            <a href="#" class="btn btn-primary"
+              style="margin-top:15px; width:100%; text-align:center; display:block;">View Package</a>
+          </div>
+        </div>
+
+        <div class="card package-card" data-title="Barcelona City Break" data-dest="spain">
+          <div class="card-img-wrap">
+            <img class="card-img" src="https://images.unsplash.com/photo-1523531294919-4bcd7c65e216?w=600&q=80"
+              alt="Barcelona Sagrada Familia" loading="lazy" />
+            <span class="card-badge">City Break</span>
+          </div>
+          <div class="card-body">
+            <p class="card-location">📍 Barcelona, Spain</p>
+            <h3 class="card-title">Barcelona City Break</h3>
+            <p class="card-desc">Gaudí architecture, tapas, and stunning beaches combine for the ultimate city break.
+            </p>
+            <div class="card-meta">
+              <div class="card-price">£649 <span>/ person</span></div>
+              <span class="card-duration">🕐 4 nights</span>
+            </div>
+            <a href="#" class="btn btn-primary"
+              style="margin-top:15px; width:100%; text-align:center; display:block;">View Package</a>
+          </div>
+        </div>
+
+        <div class="card package-card" data-title="Dubai Glamour" data-dest="dubai">
+          <div class="card-img-wrap">
+            <img class="card-img" src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=600&q=80"
+              alt="Dubai skyline with Burj Khalifa" loading="lazy" />
+            <span class="card-badge">Luxury</span>
+          </div>
+          <div class="card-body">
+            <p class="card-location">📍 Dubai, UAE</p>
+            <h3 class="card-title">Dubai Glamour</h3>
+            <p class="card-desc">World-record skyscrapers, desert safaris, and luxury shopping in the City of Gold.</p>
+            <div class="card-meta">
+              <div class="card-price">£1,099 <span>/ person</span></div>
+              <span class="card-duration">🕐 5 nights</span>
+            </div>
+            <a href="#" class="btn btn-primary"
+              style="margin-top:15px; width:100%; text-align:center; display:block;">View Package</a>
+          </div>
+        </div>
+
+        <div class="card package-card" data-title="Thailand Beach Bliss" data-dest="thailand">
+          <div class="card-img-wrap">
+            <img class="card-img" src="https://images.unsplash.com/photo-1552465011-b4e21bf6e79a?w=600&q=80"
+              alt="Thailand turquoise waters" loading="lazy" />
+            <span class="card-badge">Value Deal</span>
+          </div>
+          <div class="card-body">
+            <p class="card-location">📍 Koh Samui, Thailand</p>
+            <h3 class="card-title">Thailand Beach Bliss</h3>
+            <p class="card-desc">Warm turquoise seas, street food heaven, and tropical island hopping at its finest.</p>
+            <div class="card-meta">
+              <div class="card-price">£879 <span>/ person</span></div>
+              <span class="card-duration">🕐 10 nights</span>
+            </div>
+            <a href="#" class="btn btn-primary"
+              style="margin-top:15px; width:100%; text-align:center; display:block;">View Package</a>
+          </div>
+        </div>
+
+        <div class="card package-card" data-title="Lisbon Discovery" data-dest="portugal">
+          <div class="card-img-wrap">
+            <img class="card-img" src="https://images.unsplash.com/photo-1555881400-74d7acaacd8b?w=600&q=80"
+              alt="Lisbon colourful buildings" loading="lazy" />
+            <span class="card-badge">Hidden Gem</span>
+          </div>
+          <div class="card-body">
+            <p class="card-location">📍 Lisbon, Portugal</p>
+            <h3 class="card-title">Lisbon Discovery</h3>
+            <p class="card-desc">Charming tram rides, pastéis de nata, and stunning Atlantic coastline views.</p>
+            <div class="card-meta">
+              <div class="card-price">£549 <span>/ person</span></div>
+              <span class="card-duration">🕐 4 nights</span>
+            </div>
+            <a href="#" class="btn btn-primary"
+              style="margin-top:15px; width:100%; text-align:center; display:block;">View Package</a>
+          </div>
+        </div>
+
+        <div class="card package-card" data-title="Greek Island Hop" data-dest="greece">
+          <div class="card-img-wrap">
+            <img class="card-img" src="https://images.unsplash.com/photo-1533105079780-92b9be482077?w=600&q=80"
+              alt="Greek island harbour" loading="lazy" />
+            <span class="card-badge">Adventure</span>
+          </div>
+          <div class="card-body">
+            <p class="card-location">📍 Greek Islands</p>
+            <h3 class="card-title">Greek Island Hop</h3>
+            <p class="card-desc">Explore Mykonos, Paros, and Naxos on this ultimate island-hopping adventure.</p>
+            <div class="card-meta">
+              <div class="card-price">£1,449 <span>/ person</span></div>
+              <span class="card-duration">🕐 10 nights</span>
+            </div>
+            <a href="#" class="btn btn-primary"
+              style="margin-top:15px; width:100%; text-align:center; display:block;">View Package</a>
+          </div>
+        </div>
+
+        <!-- No results message (shown by JS when nothing matches) -->
+        <div class="no-results" id="noResults">
+          <h3>No packages found</h3>
+          <p>Try a different search term or clear your filters.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="nav-logo">Holid<span>ae</span></div>
+        <p>Making affordable travel accessible for everyone.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="packages.html">All Packages</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Support</h4>
+        <ul>
+          <li><a href="#">FAQs</a></li>
+          <li><a href="#">ATOL Protection</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:hello@holidae.co.uk">hello@holidae.co.uk</a></li>
+          <li><a href="tel:+441234567890">0123 456 7890</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="footer-bottom">&copy; 2025 Holidae Ltd. All rights reserved.</p>
+  </footer>
+
+  <script src="../js/main.js"></script>
+  <script>
+    /* Show/hide no results message */
+    const grid = document.getElementById('packagesGrid');
+    const noResults = document.getElementById('noResults');
+
+    function checkNoResults() {
+      const visible = Array.from(document.querySelectorAll('.package-card')).filter(
+        c => c.style.display !== 'none'
+      );
+      noResults.style.display = visible.length === 0 ? 'block' : 'none';
+    }
+
+    document.getElementById('packageSearch').addEventListener('input', checkNoResults);
+    document.getElementById('filterDestination').addEventListener('change', checkNoResults);
+  </script>
+</body>
+
+</html>
